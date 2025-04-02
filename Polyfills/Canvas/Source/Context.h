@@ -88,9 +88,8 @@ namespace Babylon::Polyfills::Internal
         void DeferredFlushFrame();
         bool SetFontFaceId();
 
-        Napi::ObjectReference m_canvasObject{};
-        NativeCanvas* m_canvas{};
-        std::shared_ptr<NVGcontext*> m_nvg{};
+        NativeCanvas* m_canvas;
+        std::shared_ptr<NVGcontext*> m_nvg;
 
         Font m_font;
         std::variant<std::string, CanvasGradient*> m_fillStyle{};
